@@ -1,0 +1,6 @@
+Input & Outputs
+Variables & Datatypes
+Loops (Finite & infinite)
+Functions
+Recursion
+Arrays, Vectors, Pairs, Hashmaps, Linked List
